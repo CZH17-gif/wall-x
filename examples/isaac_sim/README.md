@@ -4,6 +4,8 @@
 
 ## 录像与结果
 
+[在线切换五项任务](https://czh17-gif.github.io/portfolio/) · [查看折巾试提阶段的逐帧间距](https://czh17-gif.github.io/portfolio/#d4-replay/26.24)
+
 下表每行都是一次选定运行。时间为仿真时间，判定来自仓库内的任务检查脚本。点开录像文件可播放或下载。[指标原值](evidence/results.json) · [验证脚本](verify_trials.py)
 
 | 任务 | 动作顺序 | 仿真时间 / 推理次数 | 实测结果 | 录像 |
